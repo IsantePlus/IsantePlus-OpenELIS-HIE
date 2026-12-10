@@ -97,6 +97,7 @@ services:
             - ./configs/openelis/programs/:/var/lib/openelis-global/programs
             - ./configs/openelis/configuration:/var/lib/openelis-global/configuration
             - ./configs/openelis/menu/menu_config.json:/var/lib/openelis-global/menu/menu_config.json
+            - ./configs/openelis/tomcat/oe_server.xml:/usr/local/tomcat/conf/server.xml:ro
             
         secrets:
             - source: common.properties
